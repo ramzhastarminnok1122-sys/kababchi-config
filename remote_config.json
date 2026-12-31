@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "notice_fa": "",
   "sku_prices": {},
   "economy": {},
-  "policy": {}
+  "policy": { "max_rewarded_per_day": 40 }
 }
